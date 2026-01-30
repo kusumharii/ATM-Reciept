@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ATM Login</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.box {
+    width: 300px;
+    margin: 80px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+h2 {
+    font-size: 20px;      
+    margin-bottom: 15px;
+    text-align: left;      
+    font-weight: 600;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+<script>
+function validateLogin() {
+    let account = document.getElementById("account").value;
+    let pin = document.getElementById("pin").value;
+    let email = document.getElementById("email").value;
+
+    if (account.length !== 6 || isNaN(account)) {
+        alert("Account Number must be exactly 6 digits");
+        return false;
+    }
+
+    if (pin.length !== 4 || isNaN(pin)) {
+        alert("PIN must be exactly 4 digits");
+        return false;
+    }
+
+    if (!email.includes("@")) {
+        alert("Please enter a valid email address");
+        return false;
+    }
+
+    return true;
+}
+</script>
+</head>
+<body>
+<div class="box">
+<h2>ATM Login</h2>
+<form action="withdraw.html" onsubmit="return validateLogin()">
+    <input type="text" id="account" placeholder="6-digit Account" required>
+    <input type="password" id="pin" placeholder="4-digit PIN" required>
+    <input type="email" id="email" placeholder="Registered Email" required>
+    <button type="submit">Login</button>
+</form>
+</div>
+</body>
+</html>

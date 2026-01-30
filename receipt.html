@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ATM Receipt</title>
+<style>
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+.receipt {
+    width: 420px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+h2 { text-align: center; }
+h3 { text-align: center; font-weight: normal; }
+hr { border: none; border-top: 1px solid #ccc; }
+.row { margin: 8px 0; font-size: 16px; }
+.label { font-weight: bold; }
+.center {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+</style>
+<script>
+window.onload = function() {
+    alert("₹1000 withdrawn successfully.\nEmail sent to your registered email.");
+};
+</script>
+</head>
+<body>
+<div class="receipt">
+    <h2>ABC Bank</h2>
+    <h3>Main Branch</h3>
+    <hr>
+    <div class="row"><span class="label">Date & Time:</span> 17-01-2026 05:11 PM</div>
+    <div class="row"><span class="label">Account No:</span> XXXXXXX256</div>
+    <div class="row"><span class="label">Name:</span> Customer</div>
+    <hr>
+    <div class="row"><span class="label">Transaction:</span> Withdrawal</div>
+    <div class="row"><span class="label">Withdrawal Amount:</span> ₹1000</div>
+    <div class="row"><span class="label">Available Balance:</span> ₹4000</div>
+    <hr>
+    <div class="center">Thank you for banking with us</div>
+</div>
+</body>
+</html>
